@@ -19,6 +19,11 @@ app.get('/nombre', (req: Request, res: Response) => {
     res.send(`Xhunik Nikol Miguel Mutzutz`);
 });
 
+app.get('/carnet', (req: Request, res: Response) => {
+    console.log('Petición GET a /carnet');
+    res.send(`201900462`);
+});
+
 app.listen(PORT, () => {
     console.log(`Servidor corriendo en http://localhost:${PORT}`);
 });
