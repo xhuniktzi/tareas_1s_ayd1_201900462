@@ -11,7 +11,16 @@ app.get('/', (req, res) => {
     res.send('Hola mundo con TypeScript y Express!');
 });
 app.get('/holamundo', (req, res) => {
+    console.log('Petición GET a /holamundo');
     res.send('Hola mundo!');
+});
+app.get('/nombre', (req, res) => {
+    console.log('Petición GET a /nombre');
+    res.send(`Xhunik Nikol Miguel Mutzutz`);
+});
+app.get('/carnet', (req, res) => {
+    console.log('Petición GET a /carnet');
+    res.send(`201900462`);
 });
 app.listen(PORT, () => {
     console.log(`Servidor corriendo en http://localhost:${PORT}`);
